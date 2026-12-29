@@ -1,0 +1,26 @@
+{
+  "name": "cycles-iq",
+  "displayName": "Cycles IQ",
+  "version": "1.0.0",
+  "description": "Cycle analysis of the time series you give it, with the Cycles IQ connector: dominant cycle and phase, cycle spectrum, composite projection, Cycle Consensus Score, cyclic RSI, detrending, smoothing and private datasets; the skill reads every result by the rules of the book and gives no investment advice.",
+  "author": {
+    "name": "Lars von Thienen",
+    "email": "cyclesiq@marketzeitgeist.com",
+    "url": "https://cyclesiq.com"
+  },
+  "homepage": "https://cyclesiq.com",
+  "repository": "https://github.com/whentotrade/cycles-iq-plugin",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "cycles",
+    "cycle analysis",
+    "time series",
+    "spectral analysis",
+    "data analysis"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://marketzeitgeist.com/docs/mcp/",
+  "supportUrl": "https://marketzeitgeist.com/support.html",
+  "privacyPolicyUrl": "https://marketzeitgeist.com/privacy.html",
+  "termsOfServiceUrl": "https://marketzeitgeist.com/terms.html"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "cycles-iq",
+  "owner": {
+    "name": "Lars von Thienen",
+    "email": "cyclesiq@marketzeitgeist.com"
+  },
+  "metadata": {
+    "description": "The Cycles IQ plugin: the Cycles IQ connector for cycle analysis and the skill that reads its results by the rules of the book."
+  },
+  "plugins": [
+    {
+      "name": "cycles-iq",
+      "source": "./",
+      "description": "Cycle analysis of the time series you give it, with the Cycles IQ connector: dominant cycle and phase, cycle spectrum, composite projection, Cycle Consensus Score, cyclic RSI, detrending, smoothing and private datasets; the skill reads every result by the rules of the book and gives no investment advice.",
+      "version": "1.0.0"
+    }
+  ]
+}

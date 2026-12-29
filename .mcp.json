@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cycles-iq": {
+      "type": "http",
+      "url": "https://api.cyclesiq.com/mcp"
+    }
+  }
+}
