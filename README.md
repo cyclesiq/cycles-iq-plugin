@@ -25,7 +25,9 @@ wait verdict, no trading strategy. The skill's first rule keeps Claude to that, 
 
 ## Install
 
-- Claude (web and desktop): Customize > Plugins, find **Cycles IQ**, then connect the connector and sign in.
+- Claude (web and desktop), once the plugin is listed in Claude's directory: Customize > Plugins, find
+  **Cycles IQ**, then connect the connector and sign in. Until then: download this repository as a zip and upload
+  it under Customize > Plugins.
 - Claude Code: `/plugin marketplace add whentotrade/cycles-iq-plugin`, then `/plugin install cycles-iq@cycles-iq`.
 
 New accounts start with a trial; see https://cyclesiq.com.
