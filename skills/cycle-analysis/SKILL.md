@@ -48,8 +48,8 @@ Cycles IQ result, also for sample data and also when the user asks "based purely
 - `search_symbols` finds a market by name or ticker when the user's plan includes market data; its
   id then goes as `datasetid`. If the search is refused, ask the user for the values; do not invent
   or estimate data.
-- The sign-in carries the user's access. Never ask for an API key in the conversation and leave the
-  `api_key` parameter out.
+- The sign-in carries the user's access. Never ask the user for a key or a password in the
+  conversation, and leave the tools' optional key parameter empty.
 
 ## 2. Pick the tool
 
