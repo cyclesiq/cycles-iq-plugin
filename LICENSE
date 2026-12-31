@@ -2,15 +2,12 @@ Copyright (c) 2026 Lars von Thienen
 
 The contents of this repository (the skill `skills/cycle-analysis`, its references with the shortened chapters of the
 book "Decoding The Hidden Market Rhythm - From Detecting Cycles to Trusting Them", the README and the plugin files) are
-licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0), published by Creative Commons.
 
 You may share and adapt them for any purpose, provided you give appropriate credit, provide a link to the licence, and
 indicate if changes were made.
 
-Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
-Summary: https://creativecommons.org/licenses/by/4.0/
-
 Suggested credit: "Lars von Thienen, Decoding The Hidden Market Rhythm, shortened for the Cycles IQ tools, CC BY 4.0".
 
-The Cycles IQ service the connector calls is not part of this licence; its use is governed by
-https://marketzeitgeist.com/terms.html
+The Cycles IQ service the connector calls is not part of this licence; its use is governed by the terms of service
+linked on the plugin's page in Claude's directory.
